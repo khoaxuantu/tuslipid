@@ -107,7 +107,30 @@ export const WORK_INFO_LIST: WorkProps[] = [
       company: "FPT Software",
       time: "07/2026 - Ongoing",
       location: "Hanoi, Vietnam",
-      description: [`Updating...`],
+      description: [
+        `<b>The US client - Internet of Things domain</b>`,
+        `Spearheaded the rebuilding of IoT firmware delivery backend service from vendor \
+        outsourcing to in-house client, covering control plane and data plane architecture, scaling
+        1000+ firmware binary versions and ~400 thousands connected devices.`,
+        `Designed 35+ APIs composed contracts on over the air (OTA) connected devices,
+        bluetooth low energy (BLE) communication flow, firmware stores and device stores.`,
+        `Designed 3 core entites (firmware, device, phone) composed 15+ relational database tables.`,
+        `Designed 2+ new repositories, 4+ CI/CD pipelines on 5 isolated environments (production, \
+        preview, e2e testing, development cloud and localhost).`,
+        `Designed database seeding baselines on 5 environments, providing a testing dataset of \
+        1000+ firmware, 300+ thousands connected devices and 300+ thousands phones.`,
+        `Deployed API services complied with multi-cloud compatibility, including AWS and \
+        Alibaba Cloud.`,
+        `Proficient in a range of technologies, including Node.js, Next.js, MySQL, Docker, AWS, \
+        Alibaba Cloud, Claude.`,
+        ``,
+        `<b>The Singapore client - Aviation domain</b>`,
+        `Joined a squad maintaining systems for a Emergency Operations Center client that monitor \
+        ~500 flights/day and emit 375+ thousands flight maintenance events per month.`,
+        `Proficient in a range of technologies, including Java, Next.js, DynamoDB, Redis, Docker,\
+        AWS, Github Copilot.`,
+        `Updating...`,
+      ],
     },
   },
   {
@@ -205,6 +228,12 @@ at the 2020 Taipei Industrial Automation Exhibition.`,
 ];
 
 export const ACTIVITY_INFO_LIST: ActivityProps[] = [
+  {
+    title: "GDG DevFest Hanoi 2026",
+    time: "11/2026",
+    position: "GDG Hanoi Technical Core Team",
+    location: "Hanoi",
+  },
   {
     title: "Google I/O Extended Hanoi x AI Riser Vietnam 2026",
     time: "08/2026",

@@ -4,12 +4,13 @@ import path from "path";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   experimental: {
-    optimizePackageImports: ["react-device-detect"],
+    agentUpgrade: false,
   },
   sassOptions: {
     loadPaths: [path.join(import.meta.dirname, "./scss")],
   },
   pageExtensions: ["js", "jsx", "mdx", "ts", "tsx", "md"],
+  agentRules: false,
 };
 
 const withMdx = createMdx({
