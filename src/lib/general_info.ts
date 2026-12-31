@@ -109,26 +109,27 @@ export const WORK_INFO_LIST: WorkProps[] = [
       location: "Hanoi, Vietnam",
       description: [
         `<b>The US client - Internet of Things domain</b>`,
-        `Spearheaded the rebuilding of IoT firmware delivery backend service from vendor \
+        `Spearheaded the rebuilding of the IoT firmware delivery backend service from vendor \
         outsourcing to in-house client, covering control plane and data plane architecture, scaling
         1000+ firmware binary versions and ~400 thousands connected devices.`,
-        `Designed 35+ APIs composed contracts on over the air (OTA) connected devices,
-        bluetooth low energy (BLE) communication flow, firmware stores and device stores.`,
-        `Designed 3 core entites (firmware, device, phone) composed 15+ relational database tables.`,
+        `Designed 35+ APIs composed of contracts on over-the-air (OTA) connected devices, \
+        bluetooth-low-energy (BLE) communication flow, firmware stores and device stores.`,
+        `Designed 3 core entites (firmware, device, phone) composed of 15+ relational database \
+        tables.`,
         `Designed 2+ new repositories, 4+ CI/CD pipelines on 5 isolated environments (production, \
         preview, e2e testing, development cloud and localhost).`,
-        `Designed database seeding baselines on 5 environments, providing a testing dataset of \
+        `Designed database seeding baselines for 5 environments, providing a testing dataset of \
         1000+ firmware, 300+ thousands connected devices and 300+ thousands phones.`,
         `Deployed API services complied with multi-cloud compatibility, including AWS and \
         Alibaba Cloud.`,
         `Proficient in a range of technologies, including Node.js, Next.js, MySQL, Docker, AWS, \
-        Alibaba Cloud, Claude.`,
+        Alibaba Cloud, Gitlab, Claude.`,
         ``,
         `<b>The Singapore client - Aviation domain</b>`,
         `Joined a squad maintaining systems for a Emergency Operations Center client that monitor \
         ~500 flights/day and emit 375+ thousands flight maintenance events per month.`,
         `Proficient in a range of technologies, including Java, Next.js, DynamoDB, Redis, Docker,\
-        AWS, Github Copilot.`,
+        AWS, Bitbucket, Github Copilot.`,
         `Updating...`,
       ],
     },
